@@ -668,7 +668,7 @@
     "Description": "Referenciado o mesmo cálculo com AVERAGE.",
     "Severity": 3,
     "Scope": "Measure",
-    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"AVERAGE\\s*\\(([^\\]]+)\\].*?\\(\\1\\]\")",
+    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"(?i)CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"(?i)AVERAGE\\s*\\(([^\\]]+)\\].*?AVERAGE\\s*\\(\\1\\]\")",
     "CompatibilityLevel": 1200
   },
   {
@@ -678,7 +678,7 @@
     "Description": "Referenciado o mesmo cálculo com COUNTA.",
     "Severity": 3,
     "Scope": "Measure",
-    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"COUNTA\\s*\\(([^\\]]+)\\].*?\\(\\1\\]\")",
+    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"(?i)CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"(?i)COUNTA\\s*\\(([^\\]]+)\\].*?COUNTA\\s*\\(\\1\\]\")",
     "CompatibilityLevel": 1200
   },
   {
@@ -688,7 +688,7 @@
     "Description": "Referenciado o mesmo cálculo com COUNTROWS.",
     "Severity": 3,
     "Scope": "Measure",
-    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"COUNTROWS\\s*\\(([^\\]]+)\\).*?COUNTROWS\\s*\\(\\1\\)\")",
+    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"(?i)CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"(?i)COUNTROWS\\s*\\(([^\\]]+)\\].*?COUNTROWS\\s*\\(\\1\\]\")",
     "CompatibilityLevel": 1200
   },
   {
@@ -698,7 +698,7 @@
     "Description": "Referenciado o mesmo cálculo com DISTINCT.",
     "Severity": 3,
     "Scope": "Measure",
-    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"CALCULATETABLE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"DISTINCT\\s*\\(([^\\]]+)\\).*?DISTINCT\\s*\\(\\1\\)\")",
+    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"(?i)CALCULATETABLE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"(?i)DISTINCT\\s*\\(([^\\]]+)\\].*?DISTINCT\\s*\\(\\1\\]\")",
     "CompatibilityLevel": 1200
   },
   {
@@ -708,7 +708,7 @@
     "Description": "Referenciado o mesmo cálculo com MAX.",
     "Severity": 3,
     "Scope": "Measure",
-    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"MAX\\s*\\(([^\\]]+)\\].*?MAX\\s*\\(\\1\\]\")",
+    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"(?i)CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"(?i)MAX\\s*\\(([^\\]]+)\\].*?MAX\\s*\\(\\1\\]\")",
     "CompatibilityLevel": 1200
   },
   {
@@ -718,7 +718,7 @@
     "Description": "Referenciado o mesmo cálculo com MAXA.",
     "Severity": 3,
     "Scope": "Measure",
-    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"MAXA\\s*\\(([^\\]]+)\\].*?MAXA\\s*\\(\\1\\]\")",
+    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"(?i)CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"(?i)MAXA\\s*\\(([^\\]]+)\\].*?MAXA\\s*\\(\\1\\]\")",
     "CompatibilityLevel": 1200
   },
   {
@@ -728,7 +728,7 @@
     "Description": "Referenciado o mesmo cálculo com MIN.",
     "Severity": 3,
     "Scope": "Measure",
-    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"MIN\\s*\\(([^\\]]+)\\].*?MIN\\s*\\(\\1\\]\")",
+    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"(?i)CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"(?i)MIN\\s*\\(([^\\]]+)\\].*?MIN\\s*\\(\\1\\]\")",
     "CompatibilityLevel": 1200
   },
   {
@@ -738,7 +738,7 @@
     "Description": "Referenciado o mesmo cálculo com MINA.",
     "Severity": 3,
     "Scope": "Measure",
-    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"MINA\\s*\\(([^\\]]+)\\].*?MINA\\s*\\(\\1\\]\")",
+    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"(?i)CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"(?i)MINA\\s*\\(([^\\]]+)\\].*?MINA\\s*\\(\\1\\]\")",
     "CompatibilityLevel": 1200
   },
   {
@@ -748,7 +748,7 @@
     "Description": "Referenciado o mesmo cálculo com COUNT.",
     "Severity": 3,
     "Scope": "Measure",
-    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"COUNT\\s*\\(([^\\]]+)\\].*?\\(\\1\\]\")",
+    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"(?i)CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"(?i) COUNT\\s*\\(([^\\]]+)\\].*? COUNT\\s*\\(\\1\\]\")",
     "CompatibilityLevel": 1200
   },
   {
@@ -758,7 +758,7 @@
     "Description": "Referenciado o mesmo cálculo com SUM.",
     "Severity": 3,
     "Scope": "Measure",
-    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"SUM\\s*\\(([^\\]]+)\\].*?SUM\\s*\\(\\1\\]\")",
+    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"(?i)CALCULATE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"(?i)SUM\\s*\\(([^\\]]+)\\].*?SUM\\s*\\(\\1\\]\")",
     "CompatibilityLevel": 1200
   },
   {
@@ -768,7 +768,7 @@
     "Description": "Referenciado o mesmo cálculo com VALUES.",
     "Severity": 3,
     "Scope": "Measure",
-    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"CALCULATETABLE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"VALUES\\s*\\(([^\\]]+)\\).*?VALUES\\s*\\(\\1\\)\")",
+    "Expression": "RegEx.IsMatch(Regex.Replace(Regex.Replace(Expression, \"\\r\\n?|\\n\", \" \"),\"(?i)CALCULATETABLE\\s*\\(\\s*(?:(?!\\,).)*,\", \"\"), \"(?i)VALUES\\s*\\(([^\\]]+)\\].*?VALUES\\s*\\(\\1\\]\")",
     "CompatibilityLevel": 1200
   },
   {
